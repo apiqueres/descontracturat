@@ -37,8 +37,7 @@
     () => {
       const s = ST.service(S.service), ok = ST.db.appts.find(a => a.id === S.id)?.status === 'confirmada';
       return `<div class="ticket"><h4>¡Nos vemos, ${esc(S.name.trim().split(' ')[0])}!</h4><dl><dt>Servicio</dt><dd>${esc(s.name)} (${price(s.price)})</dd><dt>Día</dt><dd>${nice(S.date)}</dd><dt>Hora</dt><dd>${short(S.time)}</dd><dt>Estado</dt><dd>${ok ? 'Confirmada' : 'Pendiente de que el centro la confirme'}</dd><dt>Lugar</dt><dd>${S.service === 'domicilio' ? 'En tu casa' : 'Ronda del Materal, 29, Sueca'}</dd><dt>Teléfono</dt><dd>${esc(S.phone)}</dd></dl><br></div>
-      <div class="ticket-actions"><button type="button" class="btn btn-o" data-act="change">Cambiar día u hora</button><button type="button" class="btn btn-line" data-act="cancel">Cancelar cita</button></div>
-      <p class="demo">Vista previa: la cita solo se guarda en este navegador, todavía no llega al centro.</p>`;
+      <div class="ticket-actions"><button type="button" class="btn btn-o" data-act="change">Cambiar día u hora</button><button type="button" class="btn btn-line" data-act="cancel">Cancelar cita</button></div>`;
     }
   ];
   const freeOn = date => ST.slots(date, ST.service(S.service).dur, S.id).some(x => x.free);
@@ -115,7 +114,8 @@
     });
     const txt = d => (ST.db.hours[d] || []).map(([a, b]) => `${short(a)} a ${short(b)}`).join(' y ') || 'Cerrado', rows = [];
     const N = ['Domingo', 'Lunes', 'Martes', 'Miércoles', 'Jueves', 'Viernes', 'Sábado'];
-    [1, 2, 3, 4, 5, 6, 0].forEach(d => { const l = rows.at(-1); l && l.t === txt(d) ? l.to = d : rows.push({ from: d, to: d, t: txt(d) }); });
+    /* martes sin confirmar por el centro: mientras siga sin horas, no se afirma que cierre */
+    [1, 2, 3, 4, 5, 6, 0].filter(d => d !== 2 || ST.db.hours[2].length).forEach(d => { const l = rows.at(-1); l && l.t === txt(d) && (l.to + 1) % 7 === d ? l.to = d : rows.push({ from: d, to: d, t: txt(d) }); });
     $('#hoursTable').innerHTML = rows.map(x => `<tr><th scope="row">${N[x.from]}${x.to === x.from ? '' : (x.to + 6) % 7 - (x.from + 6) % 7 === 1 ? ' y ' + N[x.to].toLowerCase() : ' a ' + N[x.to].toLowerCase()}</th><td>${x.t}</td></tr>`).join('');
   }
   ST.onChange(() => { sync(); if (S.step !== 3) render(); });
