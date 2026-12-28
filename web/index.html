@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Descontractura't · Centro de fisioterapia en Sueca</title>
+<meta name="description" content="Centro de fisioterapia en Sueca (Valencia). Fisioterapia, drenaje linfático, presoterapia, rehabilitación y fisioterapia deportiva. Reserva tu cita.">
+<meta property="og:title" content="Descontractura't · Centro de fisioterapia en Sueca">
+<meta property="og:description" content="Suelta el nudo. Reserva tu cita de fisioterapia en Sueca.">
+<meta property="og:type" content="website">
+<!-- Vista previa: quitar noindex cuando las reservas lleguen de verdad al centro -->
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#37AB9C">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/subscriber.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<!-- LOADING: el logo se dibuja y el papel se rasga -->
+<div class="loader" id="loader" role="status" aria-label="Cargando">
+  <div class="loader-strips" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <svg class="loader-logo" viewBox="545 230 1320 1080" aria-hidden="true"></svg>
+</div>
+
+<a class="skip" href="#contenido">Saltar al contenido</a>
+
+<header class="nav" id="nav">
+  <a class="nav-logo" href="#inicio" aria-label="Descontractura't, inicio"><svg data-logo viewBox="545 260 1320 1040" aria-hidden="true"></svg></a>
+  <nav class="nav-links" aria-label="Principal">
+    <a href="#servicios">Servicios</a>
+    <a href="#donde-duele">¿Dónde te duele?</a>
+    <a href="#visita">Tu visita</a>
+    <a href="#contacto">Dónde estamos</a>
+  </nav>
+  <a class="btn btn-ink nav-cta" href="#reserva">Reservar cita</a>
+</header>
+
+<main id="contenido">
+
+<!-- 1. PORTADA -->
+<section class="hero" id="inicio">
+  <video class="hero-film" data-film poster="img/hero.webp" src="media/hero.mp4" muted loop playsinline preload="auto" aria-hidden="true"></video>
+  <div class="hero-copy">
+    <h1><span class="ln"><span>Suelta</span></span> <span class="ln"><span>el <em class="scribbled">nudo<svg viewBox="0 0 300 150" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M38 92C10 40 120 8 206 18c92 11 96 86 10 108C126 149 8 128 24 70 38 20 190 4 268 40"/></svg></em></span></span></h1>
+    <p>Fisioterapia en Sueca para contracturas, lesiones y todo eso que llevas semanas diciendo que ya se pasará.</p>
+    <div class="hero-cta">
+      <a class="btn btn-o btn-xl" href="#reserva">Reservar cita</a>
+      <a class="btn btn-line btn-xl" href="tel:+34635260905">635 260 905</a>
+    </div>
+  </div>
+  <div class="tear tear-w" data-tear></div>
+</section>
+
+<!-- 2. EL NUDO -->
+<section class="knot" id="nudo" aria-label="Del nudo a la calma">
+  <div class="knot-pin">
+    <svg class="knot-svg" viewBox="0 0 1200 700" aria-hidden="true"></svg>
+    <h2 class="knot-t knot-a">Así <span class="hollow">llega</span> mucha gente</h2>
+    <h2 class="knot-t knot-b">Y así nos gusta que <span class="hollow">salga</span></h2>
+  </div>
+</section>
+
+<!-- 3. SERVICIOS -->
+<section class="services" id="servicios">
+  <div class="tear tear-w up" data-tear></div>
+  <header class="sec-head">
+    <h2>Toca una <span class="hollow">puerta</span></h2>
+    <p>Detrás de cada una hay una forma de volver a moverte.</p>
+  </header>
+  <div class="doors">
+    <article class="door-card">
+      <div class="door bg-o"><video data-film poster="img/cuello.webp" src="media/cuello.mp4" muted loop playsinline preload="none" aria-hidden="true"></video><button class="leaf leaf-t" aria-label="Abrir o cerrar: Fisioterapia"><b></b></button></div>
+      <h3>Fisioterapia</h3>
+      <p>Terapia manual y masoterapia para cervicales, espalda y contracturas.</p>
+      <div class="door-foot"><strong>33 €</strong><a href="#reserva" data-book="fisio">Reservar</a></div>
+    </article>
+    <article class="door-card">
+      <div class="door bg-t"><video data-film poster="img/drenaje.webp" src="media/drenaje.mp4" muted loop playsinline preload="none" aria-hidden="true"></video><button class="leaf leaf-o" aria-label="Abrir o cerrar: Drenaje linfático"><b></b></button></div>
+      <h3>Drenaje linfático</h3>
+      <p>Un masaje suave y rítmico para piernas cargadas e hinchadas.</p>
+      <div class="door-foot"><strong>28 €</strong><a href="#reserva" data-book="drenaje">Reservar</a></div>
+    </article>
+    <article class="door-card">
+      <div class="door bg-o"><video data-film poster="img/preso.webp" src="media/preso.mp4" muted loop playsinline preload="none" aria-hidden="true"></video><button class="leaf leaf-t" aria-label="Abrir o cerrar: Presoterapia"><b></b></button></div>
+      <h3>Presoterapia</h3>
+      <p>Tú te tumbas, las botas trabajan. También combinada con drenaje linfático.</p>
+      <div class="door-foot"><strong>10 €</strong><a href="#reserva" data-book="preso">Reservar</a></div>
+    </article>
+    <article class="door-card">
+      <div class="door bg-t"><video data-film poster="img/rehab.webp" src="media/rehab.mp4" muted loop playsinline preload="none" aria-hidden="true"></video><button class="leaf leaf-o" aria-label="Abrir o cerrar: Rehabilitación"><b></b></button></div>
+      <h3>Rehabilitación</h3>
+      <p>Fuerza, equilibrio y control después de una lesión o una operación.</p>
+      <div class="door-foot"><strong>Consúltanos</strong><a href="#reserva" data-book="rehab">Reservar</a></div>
+    </article>
+    <article class="door-card">
+      <div class="door bg-o"><video data-film poster="img/deporte.webp" src="media/deporte.mp4" muted loop playsinline preload="none" aria-hidden="true"></video><button class="leaf leaf-t" aria-label="Abrir o cerrar: Fisioterapia deportiva"><b></b></button></div>
+      <h3>Fisioterapia deportiva</h3>
+      <p>Descarga muscular y vendaje funcional, antes y después de competir.</p>
+      <div class="door-foot"><strong>Consúltanos</strong><a href="#reserva" data-book="deporte">Reservar</a></div>
+    </article>
+    <article class="door-card">
+      <div class="door bg-t"><video data-film poster="img/domicilio.webp" src="media/domicilio.mp4" muted loop playsinline preload="none" aria-hidden="true"></video><button class="leaf leaf-o" aria-label="Abrir o cerrar: A domicilio"><b></b></button></div>
+      <h3>A domicilio</h3>
+      <p>Si no puedes venir al centro, la camilla va a tu casa.</p>
+      <div class="door-foot"><strong>Consúltanos</strong><a href="#reserva" data-book="domicilio">Reservar</a></div>
+    </article>
+  </div>
+  <p class="gift"><span>¿Conoces a alguien con el cuello como una piedra?</span> Tenemos tarjetas regalo en el centro.</p>
+</section>
+
+<!-- 4. DÓNDE TE DUELE -->
+<section class="body-map" id="donde-duele">
+  <div class="tear tear-w" data-tear></div>
+  <div class="bm-grid">
+    <div class="bm-fig">
+      <svg class="bm-shape" viewBox="0 0 400 500" preserveAspectRatio="none" aria-hidden="true"><path d="M34 60 372 22 392 452 196 486 12 440Z"/></svg>
+      <div class="bm-person" id="person">
+        <img src="img/cuerpo.webp" alt="Figura de papel de cuerpo entero" width="900" height="1200" loading="lazy">
+        <svg class="bm-hit" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"></svg>
+      </div>
+    </div>
+    <div class="bm-copy">
+      <h2>¿Dónde te <span class="hollow">duele</span>?</h2>
+      <p class="bm-lead">Señala la zona y te contamos qué suele haber detrás.</p>
+      <div class="bm-tabs" id="zones" role="group" aria-label="Zonas del cuerpo"></div>
+      <div class="bm-info" id="zoneInfo" aria-live="polite"></div>
+    </div>
+  </div>
+</section>
+
+<!-- 5. TU VISITA -->
+<section class="visit" id="visita">
+  <div class="tear tear-o up" data-tear></div>
+  <header class="sec-head"><h2>Vértebra a <span class="hollow">vértebra</span></h2><p>Así va una visita, de la puerta a la calle.</p></header>
+  <div class="spine-wrap">
+    <svg class="spine" viewBox="0 0 260 1400" preserveAspectRatio="xMidYMid meet" aria-hidden="true"></svg>
+    <ol class="steps">
+      <li><h3>Nos lo cuentas</h3><p>Qué te duele, desde cuándo y qué has dejado de hacer por ello.</p></li>
+      <li><h3>Te valoramos</h3><p>Miramos cómo te mueves y buscamos de dónde viene la molestia.</p></li>
+      <li><h3>Manos a la obra</h3><p>Tratamiento a tu medida: manual, con ejercicio o con lo que toque.</p></li>
+      <li><h3>Sales con deberes</h3><p>Ejercicios fáciles para casa, para que dure lo que hemos soltado.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- 6. OPINIONES -->
+<section class="reviews" id="opiniones">
+  <div class="tear tear-w" data-tear></div>
+  <div class="rv-score">
+    <p class="rv-num" aria-label="5 sobre 5">5,0</p>
+    <p class="rv-stars" aria-hidden="true"></p>
+    <p class="rv-src">20 reseñas en Google</p>
+  </div>
+  <div class="rv-notes">
+    <blockquote><p>Servicio y atención personalizada. Gran profesional y equipos a la última.</p><cite>Mariana P.</cite></blockquote>
+    <blockquote lang="ca"><p>Un 10 tant en el tracte com en el servei.</p><cite>Alex S.</cite></blockquote>
+    <blockquote><p>Trato inmejorable.</p><cite>Joan N.</cite></blockquote>
+    <blockquote lang="ca"><p>De categoria!</p><cite>Sergio S.</cite></blockquote>
+    <p class="rv-foot">Opiniones de pacientes publicadas en Neverlate.</p>
+  </div>
+  <div class="tear tear-w bottom" data-tear></div>
+</section>
+
+<!-- 7. RESERVA -->
+<section class="booking" id="reserva">
+  <header class="sec-head"><h2>Reserva tu <span class="hollow">hueco</span></h2><p>Cuatro pasos. Menos de lo que tardas en encontrar la postura en el sofá.</p></header>
+  <div class="bk">
+    <aside class="bk-side">
+      <img id="bkGuy" src="img/fisio.webp" alt="" width="900" height="1200" loading="lazy">
+      <p class="bk-bubble" id="bkBubble" aria-live="polite">¡Hola! ¿Qué necesitas?</p>
+    </aside>
+    <form class="bk-card" id="bkForm" novalidate>
+      <ol class="bk-steps" id="bkSteps" aria-label="Pasos de la reserva">
+        <li>Servicio</li><li>Día</li><li>Hora</li><li>Datos</li>
+      </ol>
+      <div class="bk-body" id="bkBody"></div>
+      <div class="bk-nav">
+        <button type="button" class="btn btn-ghost" id="bkBack">Atrás</button>
+        <button type="submit" class="btn btn-o" id="bkNext">Siguiente</button>
+      </div>
+    </form>
+  </div>
+</section>
+
+<!-- 8. CONTACTO -->
+<section class="contact" id="contacto">
+  <div class="tear tear-w" data-tear></div>
+  <div class="ct-grid">
+    <div class="ct-map"><svg id="map" viewBox="0 0 640 480" role="img" aria-label="Plano dibujado: esquina de Ronda del Materal con Carrer d'Utxana"></svg></div>
+    <div class="ct-info">
+      <h2>En la <span class="hollow">esquina</span></h2>
+      <address>Ronda del Materal, 29<br>esquina con Carrer d'Utxana<br>46410 Sueca (Valencia)</address>
+      <a class="btn btn-ink" href="https://www.google.com/maps/search/?api=1&query=Descontractura%27t%20Ronda%20del%20Materal%2029%20Sueca" target="_blank" rel="noopener">Cómo llegar</a>
+      <table>
+        <caption>Horario</caption><tbody id="hoursTable"></tbody>
+      </table>
+      <p class="ct-links"><a href="tel:+34635260905">635 260 905</a> <a href="https://www.instagram.com/descontracturat_fisioterapia/" target="_blank" rel="noopener">Instagram</a></p>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- 9. CIERRE -->
+<footer class="credits">
+  <div class="tear tear-t up" data-tear></div>
+  <div class="the-end">
+    <p class="fin">Fin</p>
+    <p>(de la contractura)</p>
+    <a class="btn btn-o btn-xl" href="#reserva">Reservar cita</a>
+  </div>
+
+  <div class="legal">
+    <span class="legal-logo"><svg data-logo viewBox="545 260 1320 1040" role="img" aria-label="Descontractura't, Centre de Fisioteràpia"></svg></span>
+    <p>Descontractura't, Centre de Fisioteràpia<br>Ronda del Materal, 29. 46410 Sueca</p>
+    <p><a href="tel:+34635260905">635 260 905</a><br><a href="https://www.instagram.com/descontracturat_fisioterapia/" target="_blank" rel="noopener">@descontracturat_fisioterapia</a></p>
+  </div>
+</footer>
+
+<div class="dock" id="dock"><a class="btn btn-ink" href="tel:+34635260905">Llamar</a><a class="btn btn-o" href="#reserva">Reservar cita</a></div>
+
+<script src="js/logo.js"></script>
+<script src="js/vendor/gsap.min.js"></script>
+<script src="js/vendor/ScrollTrigger.min.js"></script>
+<script src="js/engine.js"></script>
+<script src="js/main.js"></script>
+<script src="js/store.js"></script>
+<script src="js/booking.js"></script>
+</body>
+</html>

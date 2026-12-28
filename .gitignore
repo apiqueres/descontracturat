@@ -1,0 +1,5 @@
+# originales de marca y tipografía: no se publican
+*.ai
+*.eps
+*.otf
+.claude/
